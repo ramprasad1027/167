@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Hotel Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            margin-top: 20px;
+        }
+        .room {
+            background: white;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        button {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #219150;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hotel Management System</h1>
+</header>
+
+<div class="container">
+
+    <h2>Available Rooms</h2>
+
+    <div class="room">
+        <h3>Single Room</h3>
+        <p>Price: $50 per night</p>
+    </div>
+
+    <div class="room">
+        <h3>Double Room</h3>
+        <p>Price: $90 per night</p>
+    </div>
+
+    <div class="room">
+        <h3>Suite</h3>
+        <p>Price: $150 per night</p>
+    </div>
+
+    <h2>Book a Room</h2>
+
+    <form onsubmit="return confirmBooking()">
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Room Type</label>
+        <select required>
+            <option value="">Select Room</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Suite</option>
+        </select>
+
+        <label>Check-in Date</label>
+        <input type="date" required>
+
+        <label>Check-out Date</label>
+        <input type="date" required>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+</div>
+
+<script>
+    function confirmBooking() {
+        alert("Room booked successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>
